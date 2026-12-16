@@ -18,87 +18,87 @@ body {
 }
 
 h1 {
- text-align: center;
+ text-align: center;                         /* aqui título centrado */
 }
 
 img {
-   border: 3px solid black;
+   border: 3px solid black;                /* marco negro de la imagen */
 }
 
 ul {
- list-style: none;
- padding: 0;
+ list-style: none;                            /* quita los puntos de la lista */
+ padding: 0;                                  /* quita el hueco izquierdo que trae la lista */
 }
 
 li {
- display: inline;
+ display: inline;                             /* las opciones del menú en fila */
 }
 
 p {
-  text-indent: 40px;
-  text-align: justify;
+  text-indent: 40px;                          /* punto 9: sangría de 40px en la primera línea */
+  text-align: justify;                        /* texto justificado */
 }
 
 #header {
   background-color: var(--color-header);
-   border-bottom: 5px solid black;
+   border-bottom: 5px solid black;          /* punto 1: línea negra de 5px debajo del título */
 }
 
 #content{
-  padding-top: 10px;
+  padding-top: 10px;                         /* separación entre el título y el contenido */
 }
 
 #text {
-  clear: both;
-  width: 90%; 
+  clear: both;                              /* empieza debajo de la imagen, no a su lado */
+  width: 90%;                               /* punto 10: los párrafos ocupan el 90% de la ventana */
 }
 
 #text p {
   background-color: var(--color-parrafo);
-  border: 3px dashed black;
-  padding: 10px;
-  margin-bottom: 10px;
-   box-shadow: 4px 4px 6px gray;
+  border: 3px dashed black;               /* borde discontinuo */
+  padding: 10px;                            /* punto 11: el texto separado 10px del borde */
+  margin-bottom: 10px;                      /* separación entre párrafos */
+   box-shadow: 4px 4px 6px gray;          /* punto 5: sombra (derecha, abajo, desenfoque, color) */
 }
 
 #text p:first-child {
-   border-radius: 30px 30px 0 0;
-   background-image: url("../images/fondo.png");
-   background-repeat: repeat;
+   border-radius: 30px 30px 0 0;            /* punto 4: solo esquinas de arriba redondeadas */
+   background-image: url("../images/fondo.png");  /* punto 12: cambia fondo.png por el nombre 
+   background-repeat: repeat;               /* la imagen se repite hasta llenar el párrafo */
 }
 
 #text p:last-child {
-border-radius: 0 0 30px 30px;
+border-radius: 0 0 30px 30px;               /* punto 8: solo esquinas de abajo redondeadas */
 }
 
 #menu {
-text-align: center;
-padding: 10px 0;
+text-align: center;                         /* menú centrado */
+padding: 10px 0;                            /* aire arriba y abajo */
 }
 
 #menu a{
  color: var(--color-menu);
- text-decoration: none;
+ text-decoration: none;                     /* sin subrayado normalmente */
 }
 
 
 #menu li{
-border-left: 5px solid red;
- padding-left: 5px;
- margin-right: 5px;
+border-left: 5px solid red;              /* punto 7: línea roja de 5px a la izquierda */
+ padding-left: 5px;                        /* separa la línea del texto */
+ margin-right: 5px;                        /* separa cada opción de la siguiente */
 }
 
 #menu li a:hover{
- color: var(--color-text-hover);
- text-decoration: underline;
- text-decoration-color: red;
+ color: var(--color-text-hover);         
+ text-decoration: underline;               /* punto 14: subrayado al pasar el ratón... */
+ text-decoration-color: red;             /* ...y en rojo */
 }
 
 #footer{
  background-color: var(--color-footer);
   color: white;
   text-align: center;
-  border-top: 5px solid black;
+  border-top: 5px solid black;           /* punto 6: línea negra de 5px arriba del pie */
 }
 
 #footer a{
@@ -107,13 +107,23 @@ color: white;
 }
 
 #footer a:hover{
-color: var(--color-text-footer-hover);
+color: var(--color-text-footer-hover);     /* el enlace del pie se pone rojo */
 }
 #image {
-float: right;
-margin-right: 60px;
+float: right;                              /* punto 2: imagen a la derecha */
+margin-right: 60px;                        /* punto 3: 60px de separación a la derecha */
 }
 
 @media all and (max-width: 500px) {
-
+ img {
+    border-color: red;                /* 13.2: el borde pasa a rojo */
+    display: block;
+    width: 100%;                      /* llena su caja (#image) */
+    height: auto;                     /* mantiene la proporción */
+  }
+  #image {
+    float: none;                      /* deja de ir a la derecha */
+    width: 90%;                       /* 13.3: ocupa el 90% */
+    margin: 0 auto 10px auto;         /* 13.4: centrada */
+  }
 }
